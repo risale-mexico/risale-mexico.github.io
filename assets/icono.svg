@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50 100 100"><circle r="50" fill="#8e1d17"/><g fill="none" stroke="#f2d3a2" stroke-width="5"><circle r="9"/><path d="M0-12C8-20 8-30 0-42C-8-30-8-20 0-12Z" id="p"/><use href="#p" transform="rotate(90)"/><use href="#p" transform="rotate(180)"/><use href="#p" transform="rotate(270)"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50 100 100">
+  <rect x="-50" y="-50" width="100" height="100" rx="20" fill="#8e1d17"/>
+  <defs>
+    <g id="y">
+      <path d="M0-11C7-19 8-30 0-44C-8-30-7-19 0-11Z" fill="#f2d3a2"/>
+      <path d="M0-18C3.5-23 4-28 0-35C-4-28-3.5-23 0-18Z" fill="#8e1d17"/>
+    </g>
+  </defs>
+  <use href="#y"/><use href="#y" transform="rotate(45)"/>
+  <use href="#y" transform="rotate(90)"/><use href="#y" transform="rotate(135)"/>
+  <use href="#y" transform="rotate(180)"/><use href="#y" transform="rotate(225)"/>
+  <use href="#y" transform="rotate(270)"/><use href="#y" transform="rotate(315)"/>
+  <g fill="#f2d3a2">
+    <circle cx="0" cy="-24" r="2.6" transform="rotate(22.5)"/><circle cx="0" cy="-24" r="2.6" transform="rotate(67.5)"/>
+    <circle cx="0" cy="-24" r="2.6" transform="rotate(112.5)"/><circle cx="0" cy="-24" r="2.6" transform="rotate(157.5)"/>
+    <circle cx="0" cy="-24" r="2.6" transform="rotate(202.5)"/><circle cx="0" cy="-24" r="2.6" transform="rotate(247.5)"/>
+    <circle cx="0" cy="-24" r="2.6" transform="rotate(292.5)"/><circle cx="0" cy="-24" r="2.6" transform="rotate(337.5)"/>
+  </g>
+  <circle r="8" fill="none" stroke="#f2d3a2" stroke-width="3"/>
+  <circle r="3" fill="#f2d3a2"/>
+</svg>
