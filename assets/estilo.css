@@ -196,8 +196,8 @@ h2 {
 
 .portada {
   display: block;
-  width: 62%;
-  max-width: 260px;
+  width: 250px;
+  max-width: calc(100% - 24px);
   margin: -64px auto 0;
   border-radius: 4px;
   box-shadow: 0 18px 36px rgba(60, 5, 6, 0.35);
